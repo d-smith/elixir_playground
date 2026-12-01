@@ -1,7 +1,7 @@
 defmodule LoopTC do
   def list_len(list), do: calc_list_len(list, 0)
 
-  defp calc_list_len([],len), do: len
+  defp calc_list_len([], len), do: len
 
   defp calc_list_len([_ | tail], len) do
     calc_list_len(tail, len + 1)
@@ -34,5 +34,4 @@ defmodule LoopTC do
   defp filter_positive([_ | tail], result) do
     filter_positive(tail, result)
   end
-
 end
